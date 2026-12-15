@@ -1,0 +1,9 @@
+title: 技术随记
+description: 记录后端开发、AI Agent 与学习过程中的思考
+theme: minima
+lang: zh-CN
+url: https://oksd11.github.io
+timezone: Asia/Shanghai
+header_pages: [archive.md, about.md]
+show_excerpts: true
+plugins: [jekyll-feed]
