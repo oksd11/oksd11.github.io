@@ -4,6 +4,6 @@ theme: minima
 lang: zh-CN
 url: https://oksd11.github.io
 timezone: Asia/Shanghai
-header_pages: [archive.md, about.md]
+header_pages: [categories.md, archive.md, about.md]
 show_excerpts: true
 plugins: [jekyll-feed]
